@@ -14,7 +14,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-## Reproduce the RDRPT results
+## Reproduce the results
 
 We evaluated RDRPT on three datasets. Run the corresponding command below to reproduce each experiment. Each command uses 100 seeds and a batch size of 256.
 
