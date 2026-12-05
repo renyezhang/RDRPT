@@ -6,7 +6,7 @@ RDRPT learns a shared representation, outcome models, and a propensity model fro
 
 ## Installation
 
-From the repository root, create a virtual environment with Python 3.12. The dependencies were tested with Python 3.12.14.
+From the repository root, create a virtual environment with Python 3.12.
 
 ```bash
 python3.12 -m venv .venv
